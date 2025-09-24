@@ -1,0 +1,39 @@
+<resources>
+
+    <!--IMC APP-->
+
+    <string name="app_name">AndroidMaster</string>
+    <string name="male">Hombre</string>
+    <string name="female">Mujer</string>
+    <string name="height">Altura</string>
+    <string name="weight">Peso</string>
+    <string name="age">Edad</string>
+    <string name="imc">IMC</string>
+    <string name="calculate">Calcular</string>
+    <string name="result">Tu resultado</string>
+    <string name="recalculate">Re-Calcular</string>
+
+    <string name="normal">Normal</string>
+    <string name="overweight">Sobrepeso</string>
+    <string name="underweight">Bajo peso</string>
+    <string name="obesity">Obesidad</string>
+
+    <string name="description_normal">Tu IMC es normal. Sigue así!</string>
+    <string name="description_overweight">Tienes sobrepeso. Intenta hacer más ejercicio.</string>
+    <string name="description_underweight">Tienes bajo peso. Intenta comer más.</string>
+    <string name="description_obesity">Tienes obesidad. Intenta hacer más ejercicio y comer mejor.</string>
+
+    <string name="error">Error</string>
+
+    <!--TODO APP-->
+    <string name="todo_title">Bienvenido</string>
+    <string name="todo_categories">Categorias</string>
+    <string name="todo_task">Tareas</string>
+    <string name="add_task">Añadir Tarea</string>
+    <string name="personal_task">Personal</string>
+    <string name="business_task">Negocios</string>
+    <string name="other_task">Otros</string>
+    <string name="add_task_button">Crear Tarea</string>
+
+
+</resources>

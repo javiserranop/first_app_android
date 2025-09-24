@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="250dp"
+    android:layout_height="wrap_content"
+    android:background="@color/background_todo_app"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/white"
+        android:hint="@string/add_task"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"/>
+
+    <RadioGroup
+        android:id="@+id/rgCategories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
+
+        <RadioButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/personal_category"
+            android:checked="true"
+            android:text="@string/personal_task"
+            android:textColor="@color/white"
+            android:id="@+id/rbPersonal"/>
+        <RadioButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/business_category"
+            android:text="@string/business_task"
+            android:textColor="@color/white"
+            android:id="@+id/rbBusiness"/>
+        <RadioButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/other_category"
+            android:text="@string/other_task"
+            android:textColor="@color/white"
+            android:id="@+id/rbOther"/>
+
+
+
+    </RadioGroup>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_task_button"
+        android:backgroundTint="@color/accent"
+        android:textColor="@color/white"
+        android:id="@+id/btnAddTask"/>
+
+</LinearLayout>
